@@ -1,11 +1,11 @@
 
 ![](preview.png)
 
-# Anteprime Video Youtube
+# Preview Vids YT
 
-## Descrizione
+## Description
 
-Questa semplice barra permette, incollando URL di un video Youtube, di trasformare l'URL in un altro indirizzo che ti porta alla Thumbnail (immagine di anteprima) del video.  
+A simple tool that takes a YouTube video URL and converts it into a direct URL pointing to the video's thumbnail image.
 
-Come formati URL supporta solo questo tipo:  
+Currently supports only the following URL formats:
 `https://www.youtube.com/watch?v=-yqNI2GfXMQ`
