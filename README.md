@@ -1,5 +1,5 @@
 
-![](preview.png)
+![](preview.webp)
 
 # Preview Vids YT
 
